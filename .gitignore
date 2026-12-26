@@ -26,3 +26,11 @@ app/.cxx/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+.env.development
